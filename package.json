@@ -1,0 +1,14 @@
+{
+  "name": "hermes-talaria",
+  "version": "0.3.0",
+  "description": "Create a lean Hermes profile by moving non-core skills and disabling default toolset bloat.",
+  "bin": {
+    "hermes-talaria": "./hermes-talaria.js"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node hermes-talaria.js",
+    "dry-run": "node hermes-talaria.js --dry-run"
+  }
+}
